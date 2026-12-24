@@ -1,0 +1,7 @@
+Merkado del Pueblo
+Publicación en Netlify
+Descomprime el ZIP y sube la carpeta que contiene index.html e images.
+El logo principal es images/logo1.webp y la fachada es images/logo2.webp.
+Los enlaces de las redes sociales siguen siendo búsquedas hasta recibir los perfiles oficiales.
+Atención solo por WhatsApp al +502 5054 1830.
+Iconos de Font Awesome Free 6.7.2 con ajustes de color. https://fontawesome.com/license/free (CC BY 4.0).
